@@ -1,6 +1,6 @@
 ---
 name: d365-prototype-skill
-description: 生成高还原度、交互一致、完全契合 Dynamics 365 (D365) 开箱即用物理配置的 HTML 交互原型。接收业务诉求、实体字段元数据（Excel/CSV）或实机截图，输出列表视图、表单详情、快速视图窗体（QVF）、子网格、时间线（仅活动关联实体）、业务流程流（BPF）、仪表板等标准 D365 页面。
+description: 生成高还原度、交互一致、完全契合 Dynamics 365 (D365) 开箱即用物理配置的 HTML 交互原型：从实体字段表（Excel/CSV）加一份紧凑 JSON 配置，渲染列表视图、表单详情、快速视图窗体（QVF）、子网格、时间线、业务流程流（BPF）、仪表板与自定义弹窗，并带结构断言与运行时校验。Generate high-fidelity, interactive HTML prototypes matching Dynamics 365 (D365) model-driven app out-of-the-box UI — list views, main forms, quick view forms (QVF), subgrids, timelines, business process flows (BPF), dashboards and custom dialogs — from an entity field table plus a compact JSON config. Use when asked to draw, mock up or prototype Dynamics 365 pages（画原型、做原型、页面原型、D365 界面、列表页、表单页、BPF、仪表板）. 接收业务诉求、实体字段元数据或实机截图。
 ---
 
 # d365-prototype-skill
