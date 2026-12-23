@@ -1,4 +1,4 @@
-# dynamics-proto-spec
+# d365-prototype-skill
 
 **Dynamics 365 原型绘制规范 Skill 包（Windows / macOS 通用）** —— 指导 AI Agent 生成高还原度、交互一致、完全契合 Dynamics 365 OOTB 物理配置的 HTML 交互原型。
 
@@ -18,7 +18,7 @@
 ## 结构
 
 ```
-dynamics-proto-spec/
+d365-prototype-skill/
 ├── SKILL.md                    # Skill 入口：生成方式（渲染器优先）/ 前置检查 / 读取顺序 / 主题路由
 ├── README.md                   # 本说明
 ├── build.py                    # 命令行门面：字段表.xlsx + 配置 JSON → 渲染 → 校验 → 落盘
@@ -114,14 +114,14 @@ python -I -X utf8 build.py 项目配置.json --check    # 产物有没有被手�
 
 ```powershell
 # 将本包复制到 Claude Code 个人技能目录即可使用
-Copy-Item -Recurse .\dynamics-proto-spec $env:USERPROFILE\.claude\skills\
+Copy-Item -Recurse .\d365-prototype-skill $env:USERPROFILE\.claude\skills\
 ```
 
 **macOS（终端）**
 
 ```bash
 mkdir -p ~/.claude/skills
-cp -R ./dynamics-proto-spec ~/.claude/skills/
+cp -R ./d365-prototype-skill ~/.claude/skills/
 ```
 
 同一台机器只装这一个目录即可；包内 Python 命令在 macOS 上把 `python` 换成 `python3`。
@@ -155,7 +155,7 @@ python -I -X utf8 validate.py examples/客户关系/out/prototype.html --config 
 字段表按**配置同级目录**解析，上面的命令因此可以直接在包根目录跑。
 `run_probe.py` 需要本机装了 Edge。）
 
-验证方式二（手写路径）：对 Claude 说"用 dynamics-proto-spec 生成客户实体原型，字段包含客户名称、
+验证方式二（手写路径）：对 Claude 说"用 d365-prototype-skill 生成客户实体原型，字段包含客户名称、
 归属地域、预期毛利率、终端规模"，检查输出是否遵守红线、字段是否可追溯、命令栏是否带 CMD-CHECK 注释。
 
 ## 维护说明
@@ -217,7 +217,7 @@ python -I -X utf8 validate.py examples/客户关系/out/prototype.html --config 
 
 ### 打包（单一跨平台包）
 
-本目录就是唯一的 zip 源（`dynamics-proto-spec.zip`），Windows / macOS 共用一份，不再维护平台分叉。打包前：
+本目录就是唯一的 zip 源（`d365-prototype-skill.zip`），Windows / macOS 共用一份，不再维护平台分叉。打包前：
 
 1. 删掉 `**/__pycache__/`、`**/out/`；保留 `examples/客户关系/实体字段表.xlsx`
    （黄金样本的一部分），其他本地字段表副本不进包；

@@ -1,9 +1,9 @@
 ---
-name: dynamics-proto-spec
+name: d365-prototype-skill
 description: 生成高还原度、交互一致、完全契合 Dynamics 365 (D365) 开箱即用物理配置的 HTML 交互原型。接收业务诉求、实体字段元数据（Excel/CSV）或实机截图，输出列表视图、表单详情、快速视图窗体（QVF）、子网格、时间线（仅活动关联实体）、业务流程流（BPF）、仪表板等标准 D365 页面。
 ---
 
-# dynamics-proto-spec
+# d365-prototype-skill
 
 ## 用途
 - 作为 Dynamics 365 原型绘制请求的统一入口 skill。
